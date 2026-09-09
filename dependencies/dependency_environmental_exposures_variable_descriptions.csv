@@ -1,0 +1,398 @@
+variable_description,variable_name
+UTAS_wgts,UTAS_wgts
+"Urinary arsenic, total (ug/L)",URXUAS
+SSPFAS_wgts,SSPFAS_wgts
+Linear perfluorooctanoate (ug/L),SSNPFOA
+Br. iso of perfluorooctanoate (ug/L),SSBPFOA
+Linear perfluorooctane sulfonate (ug/L),SSNPFOS
+Monomethyl branched iso of PFOS (ug/L),SSMPFOS
+EPHPP_wgts,EPHPP_wgts
+Urinary Benzophenone-3 (ng/mL),URXBP3
+Urinary Benzophenone-3 comment,URDBP3LC
+Urinary Bisphenol A (ng/mL),URXBPH
+Urinary Bisphenol A comment,URDBPHLC
+Urinary Bisphenol F (ug/L),URXBPF
+Urinary Bisphenol F comment,URDBPFLC
+Urinary Bisphenol S (ug/L),URXBPS
+Urinary Bisphenol S comment,URDBPSLC
+Urinary Triclocarban (ng/mL),URXTLC
+Urinary Triclocarban comment,URDTLCLC
+Urinary Triclosan (ng/mL),URXTRS
+Urinary Triclosan comment,URDTRSLC
+Butyl paraben (ng/ml),URXBUP
+Butyl paraben comment,URDBUPLC
+Ethyl paraben (ng/ml),URXEPB
+Ethyl paraben comment,URDEPBLC
+Methyl paraben (ng/ml),URXMPB
+Methyl paraben comment,URDMPBLC
+Propyl paraben (ng/ml),URXPPB
+Propyl paraben comment,URDPPBLC
+"2,5-dichlorophenol (ug/L)",URX14D
+"2,5-dichlorophenol comment",URD14DLC
+"2,4-dichlorophenol (ug/L)",URXDCB
+"2,4-dichlorophenol comment",URDDCBLC
+"Cotinine, Serum (ng/mL)",LBXCOT
+"Hydroxycotinine, Serum (ng/mL)",LBXHCT
+PHTHTE_wgts,PHTHTE_wgts
+Mono(carboxynonyl) Phthalate (ng/mL),URXCNP
+Mono(carboxyoctyl) Phthalate (ng/mL),URXCOP
+MECP phthalate (ng/mL),URXECP
+Mono-n-butyl phthalate (ng/mL),URXMBP
+Mono-(3-carboxypropyl) phthalate (ng/mL),URXMC1
+Mono-ethyl phthalate (ng/mL),URXMEP
+MEHP phthalate (ng/mL),URXMHH
+MHNCH (ng/mL),URXMHNC
+Mono-(2-ethyl)-hexyl phthalate (ng/mL),URXMHP
+Mono-isobutyl phthalate (ng/mL),URXMIB
+Mono-isononyl phthalate (ng/mL),URXMNP
+MEOH phthalate (ng/mL),URXMOH
+Mono-benzyl phthalate (ng/mL),URXMZP
+VOC Subsample Weight,WTSVOC2Y
+"Blood 2,5-Dimethylfuran (ng/mL)",LBX2DF
+"Blood 1,1,1,2-Tetrachloroethane (ng/mL)",LBX4CE
+Blood Hexane (ng/mL),LBXV06
+Blood Heptane (ng/mL),LBXV07N
+Blood Octane (ng/mL),LBXV08N
+"Blood 1,2-Dichlorobenzene (ng/mL)",LBXV1D
+"Blood 1,2-Dichloroethane (ng/mL)",LBXV2A
+"Blood 1,3-Dichlorobenzene (ng/mL)",LBXV3B
+Blood Tetrachloroethene (ng/mL),LBXV4C
+Blood Bromoform (ng/mL),LBXVBF
+Blood Bromodichloromethane (ng/mL),LBXVBM
+Blood Benzene (ng/mL),LBXVBZ
+Blood Cyclohexane (ng/mL),LBXVC6
+Blood Chlorobenzene (ng/mL),LBXVCB
+Blood Chloroform (ng/mL),LBXVCF
+Blood Dibromochloromethane (ng/mL),LBXVCM
+Blood Carbon Tetrachloride (ng/mL),LBXVCT
+"Blood 1,4-Dichlorobenzene (ng/mL)",LBXVDB
+"Blood 1,2-Dibromoethane (ng/mL)",LBXVDE
+Blood Diethyl Ether (ng/mL),LBXVDEE
+"Blood 1,4-Dioxane (ng/mL)",LBXVDX
+Blood Ethyl Acetate (ng/mL),LBXVEA
+Blood Ethylbenzene (ng/mL),LBXVEB
+Blood Chloroethane (ng/mL),LBXVEC
+Blood Furan (ng/mL),LBXVFN
+Blood Isopropylbenzene (ng/mL),LBXVIPB
+Blood Methylene Chloride (ng/mL),LBXVMC
+Blood MTBE (ng/mL),LBXVME
+Blood Methylcyclopentane (ng/mL),LBXVMCP
+Blood Nitrobenzene (ng/mL),LBXVNB
+Blood o-Xylene (ng/mL),LBXVOX
+Blood Trichloroethene (ng/mL),LBXVTC
+"Blood 1,1,1-Trichloroethane (ng/mL)",LBXVTE
+Blood aaa-Trifluorotoluene (ng/mL),LBXVTFT
+Blood Tetrahydrofuran (ng/mL),LBXVTHF
+Blood Toluene (ng/mL),LBXVTO
+"Blood 1,2,3-Trichloropropane (ng/mL)",LBXVTP
+"Blood 1,2,3-Trichloropropane Comt Code",LBDVTPLC
+Blood Vinyl Bromide (ng/mL),LBXVVB
+Blood m-/p-Xylene (ng/mL),LBXVXY
+PAH_wgts,PAH_wgts
+1-Hydroxynaphthalene (ng/L),URXP01
+2-Hydroxynaphthalene (ng/L),URXP02
+3-Hydroxyfluorene (ng/L),URXP03
+2-Hydroxyfluorene (ng/L),URXP04
+1-Hydroxyphenanthrene (ng/L),URXP06
+1-Hydroxypyrene (ng/L),URXP10
+2 & 3-Hydroxyphenanthrene (ng/L),URXP25
+DEET_wgts,DEET_wgts
+DEET (ug/L),URXDEE
+DEET acid (ug/L),URXDEA
+Desethyl hydroxy DEET (ug/L),URXDHD
+SSPHTE_wgts,SSPHTE_wgts
+Mono-3-hydroxy-n-butyl phthalate (ng/mL),SSURMHBP
+Mono-2-hydroxy-iso-butyl phthlte (ng/mL),SSURHIBP
+SSFLRT_wgts,SSFLRT_wgts
+Diphenyl phosphate (ug/L),SSDPHP
+"Bis(1,3-dichloro-2-propyl) phospht(ug/L)",SSBDCPP
+Bis(1-chloro-2-propyl) phosphate (ug/L),SSBCPP
+Bis(2-chloroethyl) phosphate (ug/L),SSBCEP
+Di-p-cresyl phosphate (ug/L),SSDPCP
+Di-o-cresyl phosphate (ug/L),SSDOCP
+Dibutyl phosphate (ug/L),SSDBUP
+Dibenzyl phosphate (ug/L),SSDBZP
+"2,3,4,5-tetrabromobenzoic acid (ug/L)",SSTBBA
+HCAA_wgts,HCAA_wgts
+A-a-C (pg/mL),URXAAC
+Glu-P-1 (pg/mL),URXGLP1
+GLU-P-2 (pg/mL),URXGLP2
+Harman (pg/mL),URXHM
+IQ (pg/mL),URXIQ
+MeA-a-C (pg/mL),URXMAAC
+Norharman (pg/mL),URXNHM
+PhlP (pg/mL),URXPHIP
+Trp-P-1 (pg/mL),URXTRP1
+Trp-P-2 (pg/mL),URXTRP2
+Methylmalonic Acid (nmol/L),LBXMMASI
+UVOC_wgts,UVOC_wgts
+"N-Acel-S-(1,2-dichlorovinl)-L-cys(ng/mL)",URX1DC
+"N-acel-S-(1,2-dichlorovinl)-L-cys comt",URD1DCLC
+"N-acel-S-(2,2-dichlorvinyl)-L-cys(ng/mL)",URX2DC
+"N-acel-S-(2,2-dichlorvinyl)-L-cys comt",URD2DCLC
+2-methylhippuric acid (ng/mL),URX2MH
+3-methipurc acd & 4-methipurc acd(ng/mL),URX34M
+3-methipurc acd & 4-methipurc acid comt,URD34MLC
+N-ace-S-(2-carbamoylethyl)-L-cys(ng/mL),URXAAM
+N-ace-S-(2-carbamoylethyl)-L-cys comt,URDAAMLC
+N-ace-S-(N-methlcarbamoyl)-L-cys(ng/mL),URXAMC
+N-ace-S-(N-methlcarbamoyl)-L-cys comt,URDAMCLC
+2-amnothiazolne-4-carbxylic acid(ng/mL),URXATC
+2-amnothiazolne-4-carbxylic acid comt,URDATCLC
+N-acetyl-S-(benzyl)-L-cysteine(ng/mL),URXBMA
+N-acetyl-S-(benzyl)-L-cysteine comt,URDBMALC
+N-acetyl-S-(n-propyl)-L-cysteine(ng/mL),URXBPM
+N-acetyl-S-(n-propyl)-L-cysteine comt,URDBPMLC
+N-acetyl-S- (2-carbxyethyl)-L-cys(ng/mL),URXCEM
+N-acetyl-S-(2-carbxyethyl)-L-cys comt,URDCEMLC
+N-acetyl-S-(2-cyanoethyl)-L-cyst(ng/mL),URXCYM
+N-acetyl-S-(2-cyanoethyl)-L-cyst comt,URDCYMLC
+"N-ace-S- (3,4-dihidxybutl)-L-cys(ng/mL)",URXDHB
+"N-ace-S- (3,4-dihidxybutl)-L-cys comt",URDDHBLC
+N-ace-S-(dimethylphenyl)-L-cys(ng/mL),URXDPM
+N-ace-S-(dimethylphenyl)-L-cys comt,URDDPMLC
+N-ac-S-(2-carbmo-2-hydxel)-L-cys(ng/mL),URXGAM
+N-ac-S-(2-carbmo-2-hydxel)-L-cys comt,URDGAMLC
+N-ace-S-(2-hydroxyethyl)-L-cys(ng/mL),URXHEM
+N-ace-S-(2-hydroxyethyl)-L-cys comt,URDHEMLC
+N-ace-S-(2-hydroxypropyl)-L-cys(ng/mL),URXHP2
+N-ace-S-(2-hydroxypropyl)-L-cys comt,URDHP2LC
+N-ace-S-(3-hydroxypropyl)-L-cys(ng/mL),URXHPM
+N-ace-S-(3-hydroxypropyl)-L-cys comt,URDHPMLC
+Mandelic acid(ng/mL),URXMAD
+N-A-S-(1-hydrxMet)-2-Prpn)-L-cys(ng/mL),URXMB1
+N-A-S-(1-hydrxmet)-2-Prpn)-L-cys comt,URDMB1LC
+N-Ac-S-(2-hydrxy-3-butnyl)-L-cys(ng/mL),URXMB2
+N-Ac-S-(2-hydrxy-3-butnyl)-L-cys comt,URDMB2LC
+N-A-S-(4-hydrxy-2butn-l-yl)-L-cys(ng/mL),URXMB3
+N-A-S-(4-hydrxy-2butn-l-yl)-L-cys comt,URDMB3LC
+N-ace-S-(phenl-2-hydxyetl)-L-cys(ng/mL),URXPHE
+N-ace-S-(phenl-2-hydxyetl)-L-cys comt,URDPHELC
+Phenylglyoxylic acid(ng/mL),URXPHG
+N-acetyl-S-(phenyl)-L-cysteine(ng/mL),URXPMA
+N-acetyl-S-(phenyl)-L-cysteine comt,URDPMALC
+N-A-S-(3-hydrxprpl-1-metl)-L-cys(ng/mL),URXPMM
+N-A-S-(3-hydrxprpl-1-metl)-L-cys comt,URDPMMLC
+N-acetyl-S-(trichlorovinyl)-L-cys(ng/mL),URXTCV
+N-acetyl-S-(trichlorovinyl)-L-cys comt,URDTCVLC
+2-thoxothazlidne-4-carbxylic acid(ng/mL),URXTTC
+2-thoxothazlidne-4-carbxylic comt,URDTTCLC
+ALD_wgts,ALD_wgts
+Benzaldehyde (ng/mL),LBXBZAL
+Butyraldehyde (ng/mL),LBX4AL
+Crotonaldehyde (ng/mL),LBXCRAL
+Decanaldehyde (ng/mL),LBX10AL
+Heptanaldehyde (ng/mL),LBX7AL
+Hexanaldehyde (ng/mL),LBX6AL
+Isopentanaldehyde (ng/mL),LBXI5AL
+Nonanaldehyde (ng/mL),LBX9AL
+Octanaldehyde (ng/mL),LBX8AL
+o-Tolualdehyde (ng/mL),LBXTLAL
+Pentanaldehyde (ng/mL),LBX5AL
+Propanaldehyde (ng/mL),LBX3AL
+VNA_wgts,VNA_wgts
+N-Nitrosodiethylamine (NDEA) (ng/L),URXNDEA
+N-Nitrosoethylmethylamine (NMEA) (ng/L),URXNMEA
+N-Nitrosomorpholine (NMOR) (ng/L),URXNMOR
+N-Nitrosopiperidine (NPIP) (ng/L),URXNPIP
+N-Nitrosopyrrolidine (NPYR) (ng/L),URXNPYR
+SSPFSU_wgts,SSPFSU_wgts
+9-chlorohexadecafluoro3oxanonane (ng/mL),SSCLPF
+9-chlorohexadecafluoro(ng/mL) Comt code,SSCLPFL
+Adona(8dioxa3Hperfluorononanoate)(ng/mL),SSDONA
+Adona(perfluorononanoate) Comt code,SSDONAL
+GenX(HFPO-DA propanoateammonium(ng/mL),SSGENX
+Perflurobutanoic acid (ng/mL),SSPFBA
+Perflurobutanoic acid (ng/mL) Comt code,SSPFBAL
+Perfluoropentanoic acid (ng/mL),SSFPEA
+Perfluoropentanoic acid (ng/mL)Comt code,SSFPEAL
+Perfluorohexanoic acid (ng/mL),SSPFHA
+Perfluorohexanoic acid (ng/mL) Comt code,SSPFHAL
+Perfluoroheptanoic acid (ng/mL),SSPFHP
+Perfluoroheptanoic acid (ng/mL)Comt code,SSPFHPL
+Linear perfluorooctanoate (ng/mL),SSNFOA
+Linear perfluorooctanoate Comt code,SSNFOAL
+Branch isomers-perfluorooctanoate(ng/mL),SSBFOA
+Br. isomers-perfluorooctanoate Comt code,SSBFOAL
+Perfluorononanoic acid (ng/mL),SSPFNA
+Perfluorononanoic acid (ng/mL) Comt code,SSPFNAL
+Pefluorodecanoic acid (ng/mL),SSPFDE
+Pefluorodecanoic acid (ng/mL) Comt code,SSPFDEL
+Perfluoroundecanoic acid (ng/mL),SSPFUA
+Perfluoroundecanoic acid(ng/mL)Comt code,SSPFUAL
+Perfluorobutane sulfonic acid (ng/mL),SSPFBS
+Perfluorobutane sulfonic acid Comt code,SSPFBSL
+Perfluorohexane sulfonic acid (ng/mL),SSPFHS
+Perfluorohexane sulfonic acid Comt code,SSPFHSL
+Perfluoroheptane sulfonic acid (ng/mL),SSFHPS
+Perfluoroheptane sulfonic acid Comt code,SSFHPSL
+Linear perfluorooctane sulfonate(ng/mL),SSNFOS
+Lin perfluorooctane sulfonate Comt code,SSNFOSL
+Monomethyl branch isomers-PFOS (ng/mL),SSMFOS
+Subsample A Weight,WTSA2YR
+"Total Cotinine, urine (ng/mL)",URXCOTT
+"Total Hydroxycotinine, urine (ng/mL)",URXHCTT
+"Total Hydroxycotinine, urine Comt Code",URDHCTLC
+"Anabasine, urine (ng/mL)",URXANBT
+"Anatabine, urine (ng/mL)",URXANTT
+"Cotinine-n-oxide, urine (ng/mL)",URXCOXT
+"Nicotine, urine (ng/mL)",URXNICT
+"Nornicotine, urine (ng/mL)",URXNNCT
+"Nicotine-1 N-oxide, urine (ng/mL)",URXNOXT
+TNE - 2 (nmol/mL),URDTNE2
+TNE - 3 (nmol/mL),URDTNE3
+TNE - 6 (nmol/mL),URDTNE6
+Urinary Total NNAL (ng/mL),URXNAL
+"N'-Nitrosanabasine, urine (ng/mL)",URXNAB
+"N'-Nitrosanatabine, urine (ng/mL)",URXNAT
+"N'-Nitrosonornicotine, urine (ng/mL)",URXNNN
+AMDGYD_wgts,AMDGYD_wgts
+Acrylamide (pmol/g Hb),LBXACR
+Glycideamide (pmol/g Hb),LBXGLY
+ETHOX_wgts,ETHOX_wgts
+Ethylene Oxide (pmol/g Hb),LBXEOA
+AA_wgts,AA_wgts
+"1-Aminonaphthalene, urine (pg/mL)",URX1NP
+"2-Aminonaphthalene, urine (pg/mL)",URX2NP
+"4-Aminobiphenyl, urine (pg/mL)",URX4BP
+"o-Anisidine, urine (pg/mL)",URXANS
+"2,6-Dimethylaniline, urine (pg/mL)",URXDMN
+"o-Toluidine, urine (pg/mL)",URXOTD
+FORMAL_wgts,FORMAL_wgts
+Formaldehyde (nmol/g HB),LBXFOR
+CAFE_wgts,CAFE_wgts
+1-methyluric acid (umol/L),URXMU1
+3-methyluric acid (umol/L),URXMU2
+7-methyluric acid (umol/L),URXMU3
+"1,3-dimethyluric acid (umol/L)",URXMU4
+"1,7-dimethyluric acid (umol/L)",URXMU5
+"3,7-dimethyluric acid (umol/L)",URXMU6
+"1,3,7-trimethyluric acid (umol/L)",URXMU7
+1-methylxanthine (umol/L),URXMX1
+3-methylxanthine (umol/L),URXMX2
+7-methylxanthine (umol/L),URXMX3
+"1,3-dimethylxanthine(theophylline)umol/L",URXMX4
+"1,7-dimethylxanthine(paraxanthine)umol/L",URXMX5
+"3,7-dimethylxanthine(theobromine)umol/L",URXMX6
+"1,3,7-trimethylxanthine(caffeine)umol/L",URXMX7
+5-actylamino-6-amno-3-methyluracil(uM/L),URXAMU
+5-actylamno-6-amno-3-methylucl cmnt code,URDAMULC
+UPHOPM_wgts,UPHOPM_wgts
+"2,4-D (ug/L)",URX24D
+"3,5,6-trichloropyridinol (ug/L)",URXCPM
+4-fluoro-3-phenoxy-benzoic acid (ug/L),URX4FP
+3-phenoxybenzoic acid (ug/L),URXOPM
+Oxypyrimidine (ug/L),URXOXY
+para-Nitrophenol (ug/L),URXPAR
+Dichlorovnl-dimeth prop carboacid (ug/L),URXTCC
+Dichlorovnl-dimeth prop carboacid Code,URDTCCLC
+SSGLYP_wgts,SSGLYP_wgts
+Glyphosate,SSGLYP
+"Fluoride, water (mg/L) average 2 values",LBDWFL
+"Fluoride, plasma (umol/L) average 2",LBDPFL
+Chromium (ug/L),LBXBCR
+Chromium (nmol/L),LBDBCRSI
+Cobalt (ug/L),LBXBCO
+Cobalt (nmol/L),LBDBCOSI
+IHGEM_wgts,IHGEM_wgts
+"Mercury, inorganic (ug/L)",LBXIHG
+"Mercury, inorganic (umol/L )",LBDIHGSI
+"Mercury, ethyl (ug/L)",LBXBGE
+"Mercury, methyl (ug/L)",LBXBGM
+PBCD_wgts,PBCD_wgts
+Blood lead (ug/dL),LBXBPB
+Blood lead (umol/L),LBDBPBSI
+Blood cadmium (ug/L),LBXBCD
+Blood cadmium (umol/L),LBDBCDSI
+"Blood mercury, total (ug/L)",LBXTHG
+"Blood mercury, total (umol/L)",LBDTHGSI
+Blood selenium (ug/L),LBXBSE
+Blood selenium (umol/L),LBDBSESI
+Blood manganese (ug/L),LBXBMN
+Blood manganese (umol/L),LBDBMNSI
+SSMHHT_wgts,SSMHHT_wgts
+Mono2ethyl5hydroxyhexyl terephth (ug/L),SSMHHT
+Mono2ethyl5carboxypentyl terephth (ug/L),SSECPT
+Monooxoisononyl phthalate (ug/L),SSMONP
+CUSEZN_wgts,CUSEZN_wgts
+Serum Copper (ug/dL),LBXSCU
+Serum Copper (umol/L),LBDSCUSI
+Serum Selenium (ug/L),LBXSSE
+Serum Selenium (umol/L),LBDSSESI
+Serum Zinc (ug/dL),LBXSZN
+Serum Zinc (umol/L),LBDSZNSI
+UM_wgts,UM_wgts
+"Barium, urine (ug/L)",URXUBA
+"Cadmium, urine (ug/L)",URXUCD
+"Cobalt, urine (ug/L)",URXUCO
+"Cesium, urine (ug/L)",URXUCS
+"Molybdenum, urine (ug/L)",URXUMO
+"Manganese, urine (ug/L)",URXUMN
+"Lead, urine (ug/L)",URXUPB
+"Antimony, urine (ug/L)",URXUSB
+"Tin, urine (ug/L)",URXUSN
+"Strontium, urine (ug/L)",URXUSR
+"Thallium, urine (ug/L)",URXUTL
+"Tungsten, urine (ug/L)",URXUTU
+"Uranium, urine (ug/L)",URXUUR
+UHG_wgts,UHG_wgts
+Urine Mercury (ng/mL),URXUHG
+Blood Benzonitrile (ng/mL),LBXVBZN
+Blood Isobutyronitrile (ng/mL),LBXVIBN
+MHIBP phthalate (ng/mL),URXHIBP
+MCOCH phthalate (ng/mL),URXMCOH
+Mono-3-hydroxy-n-butyl phthalate (ng/mL),URXMHBP
+CYHA cysteine (ng/mL),URXCYHA
+IPM1 cysteine (ng/mL),URXIPM1
+IPM3 cysteine (ng/mL),URXIPM3
+PFAS_wgts,PFAS_wgts
+Perfluorodecanoic acid (ng/mL),LBXPFDE
+Perfluorohexane sulfonic acid (ng/mL),LBXPFHS
+Perfluorohexane sulfonic acid Comt Code,LBDPFHSL
+2-(N-methyl-PFOSA)acetic acid (ng/mL),LBXMPAH
+2-(N-methyl-PFOSA) acetic acid Comt Code,LBDMPAHL
+Perfluorononanoic acid (ng/mL),LBXPFNA
+Perfluoroundecanoic acid (ng/mL),LBXPFUA
+Perfluorododecanoic acid (ng/mL),LBXPFDO
+Perfluorododecanoic acid comment,LBDPFDOL
+n-perfluorooctanoic acid (ng/mL),LBXNFOA
+Br. perfluorooctanoic acid iso (ng/mL),LBXBFOA
+Br. perfluorooctanoic acid iso Comt Code,LBDBFOAL
+n-perfluorooctane sulfonic acid (ng/mL),LBXNFOS
+n-perfluorooctane sulfonic Comt Code,LBDNFOSL
+Sm-PFOS (ng/mL),LBXMFOS
+UADM_wgts,UADM_wgts
+"2,4-Diaminotoluene (4TDA) (ng/mL)",URX4TDA
+"2,6-Diaminotoluene (6TDA) (ng/mL)",URX6TDA
+4MDA (ng/mL),URX4MDA
+"1,5-Diaminonaphthalene (5NDA) (ng/mL)",URX5NDA
+p-Phenylenediamine (PPDA) (ng/mL),URXPPDA
+SSNEON_wgts,SSNEON_wgts
+Imidacloprid (ug/L),SSIMID
+Acetamiprid (ug/L),SSACET
+Clothianidin (ug/L),SSCLOT
+Thiacloprid (ug/L),SSTHIA
+5-Hydroxyimidacloprid (ug/L),SSOHIM
+N-Desmethylacetamiprid (ug/L),SSAND
+SSDEET_wgts,SSDEET_wgts
+3-(Ethylcarbamoyl)benzoic acid (ug/L),SSEMEA
+1-(3P)-1-but-4-carbox acid (ng/mL),URXHPBT
+TNE - 7 (nmol/mL),URDTNE7
+PERNT_wgts,PERNT_wgts
+"Perchlorate, urine (ng/mL)",URXUP8
+"Nitrate, urine (ng/mL)",URXNO3
+"Thiocyanate, urine (ng/mL)",URXSCN
+SSFR_wgts,SSFR_wgts
+Di-cresyl phosphates (ug/L),SSDCP
+2(isopropyl)phenyl)phenyl phosphateug/L,SSIPPP
+2(isopropyl)phenyl)phenyl phosphate cd,SSIPPPL
+4(tert-butyl)phenyl)phenyl phosphateug/L,SSBPPP
+4(tert-butyl)phenyl)phenyl phosphate cd,SSBPPPL
+OPD_wgts,OPD_wgts
+Dimethylphosphate (ng/mL),URXOP1
+Diethylphosphate (ng/mL),URXOP2
+Dimethylthiophosphate (ng/mL),URXOP3
+Diethylthiophosphate (ng/mL),URXOP4
+Dimethyldithiophosphate (ng/mL),URXOP5
+Diethyldithiophosphate (ng/mL),URXOP6
+"Fluoride, urine (mg/L)",URXUFL

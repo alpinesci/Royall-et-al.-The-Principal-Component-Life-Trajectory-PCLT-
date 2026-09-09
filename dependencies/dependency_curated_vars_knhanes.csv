@@ -1,0 +1,61 @@
+name,description,nh_name,nh_description
+id,SEQN,SEQN,SEQN
+age,age,RIDAGEYR,age
+sex,gender,RIAGENDR,gender
+HE_ALP,Alkaline phosphatase (ALP),LBXSAPSI,Alkaline phosphatase (IU/L)
+HE_ALT,Alanine aminotransferase (ALT),LBXSATSI,Alanine aminotransferase ALT (U/L)
+HE_AST,Aspartate aminotransferase (AST),LBXSASSI,Aspartate aminotransferase AST (U/L)
+HE_Bplt,Platelet count,LBXPLTSI,Platelet count (1000 cells/uL)
+HE_BUN,Blood urea nitrogen (BUN),LBDSBUSI,Blood urea nitrogen (mmol/L)
+HE_Cd,Cadmium,,
+HE_CHOL,Total cholesterol,LBDSCHSI,Cholesterol (mmol/L)
+HE_crea,Serum creatinine,LBDSCRSI,Creatinine (umol/L)
+HE_Fe,Iron,LBDSIRSI,"Iron, refrigerated serum  (umol/L)"
+HE_Folate,Folate,LBDFOTSI,Serum total folate (nmol/L)
+HE_Frtn,Ferritin,,
+HE_fT4,Free thyroxine (Free T4),,
+HE_HB,Hemoglobin,LBXHGB,Hemoglobin (g/dL)
+HE_HbA1c,Glycated hemoglobin (HbA1c),LBXGH,Glycohemoglobin (%)
+HE_HCT,Hematocrit,LBXHCT,Hematocrit (%)
+HE_HDL,HDL cholesterol,LBDHDDSI,Direct HDL-Cholesterol (mmol/L)
+HE_Hg,Mercury,,
+HE_hsCRP,High-sensitivity C-reactive protein (hs-CRP),,
+HE_insulin,Insulin,,
+HE_LDL,LDL cholesterol,,
+HE_Mn,Manganese,,
+HE_Ni,Nickel,,
+HE_Pb,Lead,,
+HE_PTH,Parathyroid hormone (PTH),,
+HE_RBC,Red blood cell count,LBXRBCSI,Red blood cell count (million cells/uL)
+HE_rGTP,Gamma-glutamyl transferase (GGT),LBXSGTSI,Gamma glutamyl transferase (U/L)
+HE_TG,Triglycerides,LBDSTRSI,"Triglycerides, refrigerated  (mmol/L)"
+HE_TIBC,Total iron-binding capacity (TIBC),,
+HE_TPOAb,Thyroid peroxidase antibody (TPOAb),,
+HE_TSH,Thyroid-stimulating hormone (TSH),,
+HE_UABcr,Urinary arsenobetaine (creatinine-adjusted),,
+HE_Uacid,Uric acid,,
+HE_Ualb,Urinary microalbumin,,
+HE_UAS3cr,"Trivalent arsenic (As__), creatinine-adjusted",,
+HE_UAS5cr,"Pentavalent arsenic (As__), creatinine-adjusted",,
+HE_UAScr,"Total urinary arsenic (creatinine-adjusted, ICP-MS)",,
+HE_UAScr_AAS,"Total urinary arsenic (creatinine-adjusted, AAS)",,
+HE_Ubil,Urinary bilirubin,,
+HE_UCREA,Urinary creatinine,,
+HE_UDMAcr,"Dimethylarsinic acid (DMA), creatinine-adjusted",,
+HE_Uglu,Urinary glucose,,
+HE_UIod,Urinary iodine,,
+HE_Ukal,Urinary potassium,,
+HE_Ukal_etc,Urinary potassium (above instrument range),,
+HE_Uket,Urinary ketones,,
+HE_UMMAcr,"Monomethylarsonic acid (MMA), creatinine-adjusted",,
+HE_UNa,Urinary sodium,,
+HE_Unitr,Urinary nitrite,,
+HE_UpH,Urine pH,,
+HE_Upro,Urinary protein,,
+HE_Uro,Urinary urobilinogen,,
+HE_USG,Urine specific gravity,,
+HE_VitA,Vitamin A (retinol),,
+HE_vitD,Vitamin D (25-hydroxyvitamin D),,
+HE_VitE,Vitamin E (_-tocopherol),,
+HE_WBC,White blood cell count,LBXWBCSI,White blood cell count (1000 cells/uL)
+HE_Zn,Zinc,,

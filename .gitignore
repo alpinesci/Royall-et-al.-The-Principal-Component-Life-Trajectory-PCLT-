@@ -1,0 +1,11 @@
+# R history files — anywhere
+.Rhistory
+
+# macOS metadata — anywhere
+.DS_Store
+
+# Ignore everything in data/
+data/*
+
+# Ignore everything in results/
+results/*
